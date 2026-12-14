@@ -4,7 +4,6 @@ Interactive project page for a controlled benchmark of quantum optimization (QAO
 
 The page explains hyperspectral imaging and the three scenes (locations, classes, ground truth), and presents the results interactively: accuracy for every selector and all eight classifiers, class-wise accuracy, random vs spatial splits, selected bands, decoders, noise on hardware, time, scaling and cost, plus every result table from the notebooks.
 
-**Authors:** Janhavi Tayade, Aparna Halbe, Sunil Bhirud, Asim Shah, Vinayak Bhatia (Sardar Patel Institute of Technology, Mumbai; COEP Technological University, Pune). Manuscript under review.
 
 ## Files
 - `index.html` – the page
